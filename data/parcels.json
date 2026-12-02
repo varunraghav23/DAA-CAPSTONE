@@ -1,0 +1,66 @@
+[
+  {
+    "id": "P01",
+    "priority": 9,
+    "deadline": 2,
+    "weight": 4,
+    "value": 80,
+    "destination": "C1"
+  },
+  {
+    "id": "P02",
+    "priority": 7,
+    "deadline": 1,
+    "weight": 6,
+    "value": 70,
+    "destination": "C2"
+  },
+  {
+    "id": "P03",
+    "priority": 10,
+    "deadline": 3,
+    "weight": 5,
+    "value": 100,
+    "destination": "C3"
+  },
+  {
+    "id": "P04",
+    "priority": 5,
+    "deadline": 2,
+    "weight": 3,
+    "value": 45,
+    "destination": "C4"
+  },
+  {
+    "id": "P05",
+    "priority": 8,
+    "deadline": 4,
+    "weight": 7,
+    "value": 90,
+    "destination": "C5"
+  },
+  {
+    "id": "P06",
+    "priority": 6,
+    "deadline": 1,
+    "weight": 2,
+    "value": 55,
+    "destination": "C6"
+  },
+  {
+    "id": "P07",
+    "priority": 4,
+    "deadline": 5,
+    "weight": 8,
+    "value": 60,
+    "destination": "C2"
+  },
+  {
+    "id": "P08",
+    "priority": 9,
+    "deadline": 3,
+    "weight": 4,
+    "value": 85,
+    "destination": "C4"
+  }
+]
