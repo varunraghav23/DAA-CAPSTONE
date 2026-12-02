@@ -1,0 +1,33 @@
+MINI-COURIER PLANNER - EXECUTION REPORT
+=======================================================
+Phase 2 - Parcel Prioritization
+Sorted order: P03, P01, P08, P05, P02, P06, P04, P07
+Knapsack capacity: 15
+Selected parcels: P03, P01, P08, P06
+Selected weight: 15
+Maximum value: 320
+
+Phase 3 - Route Maker
+Depot -> C1: distance 4
+Depot -> C3: distance 8
+Depot -> C4: distance 5
+Depot -> C6: distance 7
+TSP route: Depot -> C1 -> C4 -> C6 -> C3 -> Depot
+TSP route length: 23
+
+Phase 4 - Runtime Performance
+Merge Sort: 0.00000716 seconds
+0/1 Knapsack: 0.00001550 seconds
+Dijkstra: 0.00000539 seconds
+Nearest-Neighbor TSP: 0.00000274 seconds
+
+Complexities
+Merge Sort: O(n log n) time, O(n) auxiliary space
+0/1 Knapsack: O(nW) time and O(nW) DP-table space
+Dijkstra with heap: O((V+E) log V) time
+Nearest-Neighbor TSP: O(V^2) time
+
+Phase 5 - Conclusion
+The integrated planner prioritizes parcels, selects a feasible high-value
+set, computes shortest paths, builds an approximate delivery tour,
+and records runtime for comparison.
